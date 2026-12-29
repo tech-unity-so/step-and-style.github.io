@@ -1,8 +1,10 @@
 # Step & Style
 
-An online shop for shoes and bags in Mogadishu, Somalia, built as a front-end group project.
+An online shop for shoes and bags in Mogadishu, Somalia, built as a front-end group project by Tech Unity.
 
-**Live site:** https://step-and-style.github.io
+**Live site:** https://step-and-style-one.vercel.app
+
+**Backup site:** https://tech-unity-so.github.io/step-and-style/
 
 ## Features
 
@@ -21,7 +23,7 @@ React, React Router and Vite.
 
 ## Branches
 
-- `main`: the built site that visitors see
+- `main`: the built backup site
 - `source`: the source code
 
 ## Run it on your computer
@@ -29,8 +31,8 @@ React, React Router and Vite.
 You need [Node.js](https://nodejs.org) (LTS) and Git.
 
 ```bash
-git clone -b source https://github.com/step-and-style/step-and-style.github.io.git
-cd step-and-style.github.io
+git clone -b source https://github.com/tech-unity-so/step-and-style.git
+cd step-and-style
 npm install
 npm run dev
 ```
